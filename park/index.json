@@ -291,6 +291,16 @@
       "url": "https://cdn.jsdelivr.net/gh/zserez66-zss/avbox@main/park/chaturbate.js",
       "sha256": "5f75ebd97a0638e78830c61175d3d02121eff4aeb7cdf2ad90eee35e202d4e9d",
       "apiVersion": 2
+    },
+    {
+      "key": "twiclip",
+      "name": "TwiClip",
+      "version": "0.0.1",
+      "minAppVersion": "0.9.2",
+      "description": "推特视频排行榜：热度榜、点赞/播放/时长排序与分类搜索",
+      "url": "https://cdn.jsdelivr.net/gh/zserez66-zss/avbox@main/park/twiclip.js",
+      "sha256": "5ef2629fad1094107692063efca9a99545a93d52cfd726c2af2a805de981c3ca",
+      "apiVersion": 2
     }
   ]
 }
