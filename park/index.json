@@ -301,6 +301,16 @@
       "url": "https://cdn.jsdelivr.net/gh/zserez66-zss/avbox@main/park/twiclip.js",
       "sha256": "5ef2629fad1094107692063efca9a99545a93d52cfd726c2af2a805de981c3ca",
       "apiVersion": 2
+    },
+    {
+      "key": "freecosplay",
+      "name": "FreeCosplay",
+      "version": "0.0.1",
+      "minAppVersion": "0.9.2",
+      "description": "FreeCosplay 韩国写真/Cosplay 图集：最新与厂牌流，预览图直链，可搜索",
+      "url": "https://cdn.jsdelivr.net/gh/zserez66-zss/avbox@main/park/freecosplay.js",
+      "sha256": "1ae23ff89b3dcfb6922d631945c191bb69f0b396d347a4da3e3315be42e77a89",
+      "apiVersion": 2
     }
   ]
 }
